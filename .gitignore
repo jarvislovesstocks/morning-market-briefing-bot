@@ -1,0 +1,23 @@
+# ─── Secrets & credentials (NEVER commit these) ───
+.env
+gmail_credentials.json
+gmail_token.json
+
+# ─── Local runtime files ───
+briefing_memory.db
+*.log
+apify_debug.json
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ─── OS / editor junk ───
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
